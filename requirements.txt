@@ -1,0 +1,9 @@
+requests>=2.31
+pandas>=2.1
+numpy>=1.26
+psycopg2-binary>=2.9
+SQLAlchemy>=2.0
+python-dotenv>=1.0
+streamlit>=1.32
+plotly>=5.20
+pytest>=8.0
